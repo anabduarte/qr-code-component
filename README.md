@@ -57,8 +57,7 @@ No additional dependencies or installation are required.
 ## 🔗 Links
 
 * [Frontend Mentor Challenge](https://www.frontendmentor.io/challenges/qr-code-component-iux_sIO_H)
-* [Live Site](#)
-* [Repository](#)
+* [Repository](https://github.com/anabduarte?tab=repositories)
 
 ## 👩‍💻 Author
 
