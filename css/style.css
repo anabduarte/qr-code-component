@@ -20,9 +20,9 @@ body {
     
 }
 
-#container {
-    width: 400px;
-    height: 550px;
+.container {
+    max-width: 400px;
+    max-height: 550px;
     padding: 30px;
 
     background-color: #fff;
